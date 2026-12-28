@@ -1,0 +1,143 @@
+// import {
+//   SiMongodb,
+//   SiMongoose,
+//   SiExpress,
+//   SiReact,
+//   SiReactrouter,
+//   SiNodedotjs,
+//   SiJavascript,
+//   SiTailwindcss,
+//   SiRedux,
+//   SiAxios,
+//   SiThreedotjs,
+//   SiJsonwebtokens,
+//   SiPassport,
+//   SiGoogle,
+//   SiCloudinary,
+//   SiRazorpay,
+//   SiGit,
+//   SiGithub,
+//   SiVite,
+//   SiVercel,
+// } from 'react-icons/si';
+// import { Sparkles, Activity, Mail, Upload, Lock } from 'lucide-react';
+
+export const SKILLS = [
+  {
+    name: 'HTML5',
+    color: '#F97316',
+    desc: 'Semantic markup, accessible document structure, SEO-friendly layouts & responsive media.',
+    pos: [-2.4, 2.8, -1.6],
+  },
+  {
+    name: 'CSS',
+    color: '#60A5FA',
+    desc: 'Flexbox, CSS Grid, fluid typography, keyframe animations & responsive dark-mode layouts.',
+    pos: [2.4, 2.5, 1.6],
+  },
+  {
+    name: 'JavaScript',
+    color: '#FACC15',
+    desc: 'ES6+ features, async/await workflows, closures, DOM APIs & modular application logic.',
+    pos: [0.2, -2.1, -1.8],
+  },
+  {
+    name: 'React 19',
+    color: '#6366F1',
+    desc: 'Modern UI architecture, concurrent rendering, custom hooks & responsive 60fps interfaces.',
+    pos: [-3.9, 1.7, 0.6],
+  },
+  {
+    name: 'Node.js',
+    color: '#10B981',
+    desc: 'Event-driven backend APIs, JWT auth middleware, Multer pipelines & Nodemailer automation.',
+    pos: [3.8, 1.8, -0.7],
+  },
+  {
+    name: 'MongoDB',
+    color: '#34D399',
+    desc: 'Schema design, aggregation pipelines, indexing & scalable Atlas cloud storage.',
+    pos: [0.3, 2.9, -2.2],
+  },
+  {
+    name: 'Express.js',
+    color: '#A1A1AA',
+    desc: 'RESTful routing, secure CORS/cookie configs, role-based access & error handling.',
+    pos: [2.9, -1.3, 1.2],
+  },
+  {
+    name: 'Tailwind CSS',
+    color: '#38BDF8',
+    desc: 'Utility-first design systems, glassmorphic dark UIs & mobile-first adaptive layouts.',
+    pos: [-3.0, -1.4, 1.4],
+  },
+  {
+    name: 'Redux Toolkit',
+    color: '#A855F7',
+    desc: 'Predictable global state, shopping carts, resume editors & async API slices.',
+    pos: [-1.3, -0.2, 2.3],
+  },
+  {
+    name: 'Axios',
+    color: '#8B5CF6',
+    desc: 'Promise-based HTTP requests, auth interceptors, credential handling & API error pipelines.',
+    pos: [-4.0, -0.1, -1.9],
+  },
+  {
+    name: 'Gemini AI',
+    color: '#C084FC',
+    desc: 'Generative AI resume crafting, personalized diet plans & intelligent workflows.',
+    pos: [0.0, 0.1, -0.1],
+  },
+];
+// export const skillGroups = [
+//   {
+//     key: 'frontend',
+//     label: 'Frontend',
+//     items: [
+//       { name: 'React 19', icon: SiReact },
+//       { name: 'Redux Toolkit', icon: SiRedux },
+//       { name: 'JavaScript (ES6+)', icon: SiJavascript },
+//       { name: 'Tailwind CSS', icon: SiTailwindcss },
+//       { name: 'React Router', icon: SiReactrouter },
+//       { name: 'Axios', icon: SiAxios },
+//       { name: 'Three.js / R3F', icon: SiThreedotjs },
+//     ],
+//   },
+//   {
+//     key: 'backend',
+//     label: 'Backend & Auth',
+//     items: [
+//       { name: 'Node.js', icon: SiNodedotjs },
+//       { name: 'Express.js', icon: SiExpress },
+//       { name: 'JWT', icon: SiJsonwebtokens },
+//       { name: 'Passport.js', icon: SiPassport },
+//       { name: 'Google OAuth 2.0', icon: SiGoogle },
+//       { name: 'bcryptjs', icon: Lock },
+//       { name: 'Nodemailer', icon: Mail },
+//     ],
+//   },
+//   {
+//     key: 'database',
+//     label: 'Database & Media',
+//     items: [
+//       { name: 'MongoDB & Atlas', icon: SiMongodb },
+//       { name: 'Mongoose', icon: SiMongoose },
+//       { name: 'Cloudinary', icon: SiCloudinary },
+//       { name: 'Multer', icon: Upload },
+//     ],
+//   },
+//   {
+//     key: 'tooling',
+//     label: 'AI, Payments & Tooling',
+//     items: [
+//       { name: 'Gemini AI', icon: Sparkles },
+//       { name: 'Google Health API', icon: Activity },
+//       { name: 'Razorpay', icon: SiRazorpay },
+//       { name: 'Vite', icon: SiVite },
+//       { name: 'Git', icon: SiGit },
+//       { name: 'GitHub', icon: SiGithub },
+//       { name: 'Vercel', icon: SiVercel },
+//     ],
+//   },
+// ];
